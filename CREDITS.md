@@ -5,7 +5,8 @@ The Gemini images and the iris photo are stand-ins until Ines has her own photog
 
 ## Mock images (replace before launch)
 - Hero, Finesse product card and the three Finesse note panels: AI-generated with Gemini,
-  supplied by the designer. Sources are the `Gemini_Generated_Image_*.jpg` files in `assets/h/`.
+  supplied by the designer. Current sources are in `assets/h/source/` (`hero-*`, `note-*`);
+  earlier mocks are the `Gemini_Generated_Image_*.jpg` files in `assets/h/`.
 
 ## Public domain / CC0 / no known restrictions
 - `assets/c/iris-pallida.webp`: De Gouy after Pierre-Joseph Redouté, *Dalmatian Iris (Iris pallida)*, Les Liliacées (public domain).

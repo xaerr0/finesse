@@ -25,9 +25,19 @@
       e.preventDefault();
       var status = form.querySelector('.form-status');
       var signup = form.classList.contains('signup');
-      if (status) status.textContent = signup ? 'You’re on the list.' : 'Message sent. Ines will reply by email.';
-      form.reset();
+      var size = form.querySelector('input[name="size"]:checked');
+      var msg = size ? 'Thank you. We’ll email you when the ' + size.value + ' is ready to order.'
+        : signup ? 'You’re on the list.' : 'Message sent. Ines will reply by email.';
+      if (status) status.textContent = msg;
+      var email = form.querySelector('input[type="email"]');
+      if (size && email) email.value = ''; else form.reset();
     });
+  });
+
+  // Order page: show the price of the chosen size.
+  var price = document.querySelector('[data-price]');
+  document.querySelectorAll('input[name="size"]').forEach(function (r) {
+    r.addEventListener('change', function () { if (price && r.checked) price.textContent = r.dataset.priceLabel; });
   });
 
   var year = document.querySelector('[data-year]');
