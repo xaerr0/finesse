@@ -37,6 +37,7 @@
         <li><a href="order.html" aria-current="page">Finesse</a></li>
         <li><a href="index.html#about">About</a></li>
         <li><a href="index.html#perfume-bar">Perfume Bar</a></li>
+        <li><a href="index.html#events">Events</a></li>
         <li><a href="index.html#contact">Contact</a></li>
       </ul>
     </nav>
@@ -52,7 +53,9 @@
     <!-- Order page. No checkout yet: the button collects an email. Swap for Stripe/Shopify when ready. -->
     <section class="order" aria-labelledby="order-title">
       <div class="order-photo">
-        <img src="assets/products/finesse.webp" width="874" height="799" alt="The Finesse Eau de Parfum bottle with a gold cap beside its purple Finesse by Ines box">
+        <img class="is-shown" data-size="30 ml" src="assets/products/finesse.webp" width="874" height="799" alt="The Finesse Eau de Parfum bottle with a gold cap beside its purple Finesse by Ines box">
+        <!-- 10 ml photo, shown when the 10 ml size is chosen. Source: assets/products/source/finesse-10ml.jpg -->
+        <img data-size="10 ml" src="assets/products/finesse-10ml.webp" width="682" height="682" alt="The slim 10 ml Finesse travel spray with a gold cap beside its tall purple box" aria-hidden="true">
         <span class="badge">Launching soon</span>
       </div>
 
@@ -110,6 +113,7 @@
         <ul>
           <li><a href="index.html#about">About Ines</a></li>
           <li><a href="index.html#perfume-bar">Perfume Bar</a></li>
+          <li><a href="index.html#events">Events</a></li>
           <li><a href="index.html#contact">Contact</a></li>
           <li><a href="index.html#contact">Wholesale</a></li>
         </ul>

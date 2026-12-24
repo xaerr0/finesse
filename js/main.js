@@ -34,10 +34,19 @@
     });
   });
 
-  // Order page: show the price of the chosen size.
+  // Order page: show the price and the bottle photo of the chosen size.
   var price = document.querySelector('[data-price]');
+  var photos = document.querySelectorAll('.order-photo img[data-size]');
   document.querySelectorAll('input[name="size"]').forEach(function (r) {
-    r.addEventListener('change', function () { if (price && r.checked) price.textContent = r.dataset.priceLabel; });
+    r.addEventListener('change', function () {
+      if (!r.checked) return;
+      if (price) price.textContent = r.dataset.priceLabel;
+      photos.forEach(function (img) {
+        var on = img.dataset.size === r.value;
+        img.classList.toggle('is-shown', on);
+        if (on) img.removeAttribute('aria-hidden'); else img.setAttribute('aria-hidden', 'true');
+      });
+    });
   });
 
   // Links like "Enquire about your event" preselect the enquiry type on the contact form.

@@ -15,6 +15,7 @@ Search `index.html` and the three `order*.html` pages for `[` to find every brac
 ## Collection
 - Three fragrances, all in 10 ml and 30 ml (Ines, Nov 2026): Finesse, Finesse Oud and Finesse for All.
   Product photos are in `assets/products` (originals in `assets/products/source`).
+  Each order page swaps between the 30 ml photo and a 10 ml travel-spray photo (Dec 2026) with the size buttons.
 - Finesse for All: description received from Ines (Dec 2026) and in place on `order-for-all.html`.
   Notes split from that copy as top bergamot, heart bamboo, base sandalwood; confirm with her.
   The card's mood line ("Bergamot, bamboo and creamy sandalwood") is drawn from it too.
@@ -29,6 +30,11 @@ Search `index.html` and the three `order*.html` pages for `[` to find every brac
 - Section added on the homepage (`#perfume-bar`) with Ines's copy (Dec 2026) and the contact form
   now has an enquiry type and an event date field. Pricing, group sizes and how long a session runs
   are not on the site yet; add them if Ines wants them shown.
+
+## Events
+- Homepage `#events` section (nav tab between Perfume Bar and Contact, Dec 2026). No events sent yet,
+  so it says none are scheduled and points to the mailing list and the Perfume Bar. Needs dates,
+  names and places from Ines; confirm this is what she meant by "Events".
 
 ## About
 - Two lines worth checking with her: "...recall memories, and experience particular emotions"
