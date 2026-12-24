@@ -15,10 +15,20 @@ Search `index.html` and the three `order*.html` pages for `[` to find every brac
 ## Collection
 - Three fragrances, all in 10 ml and 30 ml (Ines, Nov 2026): Finesse, Finesse Oud and Finesse for All.
   Product photos are in `assets/products` (originals in `assets/products/source`).
-- Finesse Oud and Finesse for All: a one-line mood for the collection card, plus story and notes
-  for their order pages (`order-oud.html`, `order-for-all.html`).
+- Finesse for All: description received from Ines (Dec 2026) and in place on `order-for-all.html`.
+  Notes split from that copy as top bergamot, heart bamboo, base sandalwood; confirm with her.
+  The card's mood line ("Bergamot, bamboo and creamy sandalwood") is drawn from it too.
+- Finesse Oud: Ines says its description is "under construction". The card and order page say
+  "Description coming soon", and the notes list is left out until it arrives.
+  (Her note read "Product description for Finesse- Under construction"; Finesse already has copy,
+  so this was taken to mean Oud. Confirm.)
 - Prices for all three, 10 ml and 30 ml.
 - Her email had empty "Collection" and "Get updates" sections; copy for both still to come.
+
+## Services: Perfume Bar
+- Section added on the homepage (`#perfume-bar`) with Ines's copy (Dec 2026) and the contact form
+  now has an enquiry type and an event date field. Pricing, group sizes and how long a session runs
+  are not on the site yet; add them if Ines wants them shown.
 
 ## About
 - Two lines worth checking with her: "...recall memories, and experience particular emotions"

@@ -15,7 +15,7 @@ The Gemini images and the iris photo are stand-ins until Ines has her own photog
   https://commons.wikimedia.org/wiki/File:Henry_Joseph_Redout%C3%A9_-_Les_Roses-_Rosa_Damascena,_subalba_-_1965.291_-_Cleveland_Museum_of_Art.jpg
 - `assets/c/parrot-longbill.webp`: Edward Lear, *Long-billed Parrakeet-Maccaw* (public domain).
   https://commons.wikimedia.org/wiki/File:Enicognathus_leptorhynchus_-Psittacara_leptorhyncha_Long-billed_Parrakeet-Maccaw_-by_Edward_Lear_1812-1888.jpg
-- `assets/c/parrot-engraving-plum.webp`: *Stories about birds of land and water* (1874), Internet Archive Book Images, no known restrictions. Tinted plum.
+- `assets/c/parrot-engraving-plum.webp` (no longer used on the site; replaced by the logo bird): *Stories about birds of land and water* (1874), Internet Archive Book Images, no known restrictions. Tinted plum.
   https://commons.wikimedia.org/wiki/File:Stories_about_birds_of_land_and_water_(1874)_(14750556032).jpg
 - `assets/c/velvet-rose.webp`: *Textile (France), ca. 1915*, Cooper Hewitt (public domain).
   https://commons.wikimedia.org/wiki/File:Textile_(France),_ca._1915_(CH_18354607).jpg
@@ -33,3 +33,7 @@ The Gemini images and the iris photo are stand-ins until Ines has her own photog
   https://commons.wikimedia.org/wiki/File:Purple_Iris_(8757281384).jpg
 
 Paper tones on the paintings were neutralised and captions cropped so they sit on the page.
+
+## Supplied by the client
+- `assets/img/ines-portrait.webp`, `assets/img/ines-perfume-bar.webp`: headshots from Ines (Dec 2026). Originals in `assets/img/source`.
+- `assets/img/bird-plum.webp`: the bird from the Finesse logo, cut out of Ines's file and recoloured plum.

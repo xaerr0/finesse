@@ -129,7 +129,7 @@ p { text-wrap: pretty; }
   padding: 1rem var(--gutter);
 }
 .brand { display: block; }
-.brand img { width: clamp(170px, 17vw, 250px); height: auto; }
+.brand img { width: clamp(210px, 21vw, 320px); height: auto; }
 .nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 0 clamp(1rem, 2.6vw, 2.5rem); }
 .nav a, .header-cta {
   display: inline-flex; align-items: center;
@@ -294,15 +294,22 @@ p { text-wrap: pretty; }
   border-left: 6px solid var(--ink);
 }
 
-/* ---------- About: centred, after Ellis Brooklyn's "Scents of belonging" ---------- */
+/* ---------- About: portrait beside a centred story ---------- */
 
 .about {
   max-width: var(--max);
   margin-inline: auto;
   padding: clamp(4rem, 8vw, 6.5rem) var(--gutter);
 }
-.about-story { max-width: 44rem; margin-inline: auto; text-align: center; }
-.about-mark { width: 120px; height: auto; margin: 0 auto 1.5rem; }
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2.5rem, 6vw, 6rem);
+  align-items: center;
+}
+.about-portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; background: var(--sand); }
+.about-story { max-width: 40rem; margin-inline: auto; text-align: center; }
+.about-mark { width: 110px; height: auto; margin: 0 auto 1.25rem; }
 .about .lede {
   margin-top: 2rem;
   font-family: var(--serif);
@@ -312,6 +319,7 @@ p { text-wrap: pretty; }
 }
 .about .lede + p { margin-top: 1.25rem; color: var(--ink-soft); }
 .sign { margin-top: 1.5rem; font-family: var(--serif); font-style: italic; font-size: 1.5rem; }
+.sign-role { margin-top: .15rem; font-size: .75rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-soft); }
 
 /* brand bio: four short answers in a row */
 .bio {
@@ -323,6 +331,30 @@ p { text-wrap: pretty; }
 .bio div { padding-top: 1.1rem; border-top: 1px solid var(--ink); }
 .bio dt { font-size: .75rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; }
 .bio dd { margin: .6rem 0 0; color: var(--ink-soft); }
+
+/* ---------- Services: Perfume Bar ---------- */
+
+.service {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  background: var(--sand);
+  margin-bottom: clamp(4rem, 8vw, 6rem);
+}
+.service-photo { min-height: 100%; }
+.service-photo img { width: 100%; height: 100%; aspect-ratio: 5 / 6; object-fit: cover; object-position: 50% 20%; }
+.service-copy {
+  align-self: center;
+  max-width: 34rem;
+  padding: clamp(3rem, 7vw, 6rem) var(--gutter);
+}
+.eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; color: var(--ink-soft); }
+.service h2 { margin-top: .75rem; font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem); }
+.service-lede { margin-top: 1.25rem; font-family: var(--serif); font-style: italic; font-size: clamp(1.2rem, 1.05rem + .5vw, 1.45rem); line-height: 1.5; }
+.service-list { margin: 2rem 0 2.25rem; }
+.service-list div { display: grid; grid-template-columns: 6rem 1fr; gap: 1rem; padding: .85rem 0; border-top: 1px solid var(--rule); }
+.service-list dt { font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; padding-top: .2rem; }
+.service-list dd { margin: 0; color: var(--ink-soft); }
+.service-list a { color: var(--ink); text-underline-offset: 4px; overflow-wrap: anywhere; }
 
 /* ---------- Instagram row ---------- */
 
@@ -358,7 +390,7 @@ p { text-wrap: pretty; }
   margin-bottom: .4rem;
   font-size: .75rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
 }
-.field input, .field textarea {
+.field input, .field textarea, .field select {
   width: 100%; min-width: 0;
   padding: .75rem .9rem;
   font: inherit;
@@ -367,8 +399,10 @@ p { text-wrap: pretty; }
   border: 1px solid rgba(30, 0, 47, .35);
   border-radius: 0;
 }
-.field input:focus-visible, .field textarea:focus-visible { outline: none; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.field input:focus-visible, .field textarea:focus-visible, .field select:focus-visible { outline: none; border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
 .field-wide { grid-column: 1 / -1; }
+.field select { appearance: none; padding-right: 2.5rem; background: var(--field) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%231E002F' stroke-width='1.5'/%3E%3C/svg%3E") no-repeat right .9rem center / 12px 8px; }
+.field .optional { font-weight: 400; letter-spacing: .04em; text-transform: none; color: var(--ink-soft); }
 .field textarea { resize: vertical; min-height: 8rem; }
 .contact-form .button { justify-self: start; }
 .form-status { min-height: 1.6em; font-size: .9375rem; }
@@ -512,6 +546,10 @@ p { text-wrap: pretty; }
   .gram-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .gram-grid li:nth-child(n+4) { display: none; }
   .contact { grid-template-columns: 1fr; }
+  .about-intro { grid-template-columns: 1fr; }
+  .about-portrait { max-width: 22rem; margin-inline: auto; }
+  .service { grid-template-columns: 1fr; }
+  .service-photo img { aspect-ratio: 4 / 3; object-position: 50% 15%; }
   /* phones: the photo becomes a cropped band around the bottle, copy sits below it */
   .hero-photo { position: static; height: auto; aspect-ratio: 5 / 4; object-position: 10% 50%; }
   .hero-inner { display: block; min-height: 0; padding-block: 2rem 2.75rem; }

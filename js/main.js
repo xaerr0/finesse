@@ -40,6 +40,12 @@
     r.addEventListener('change', function () { if (price && r.checked) price.textContent = r.dataset.priceLabel; });
   });
 
+  // Links like "Enquire about your event" preselect the enquiry type on the contact form.
+  var topic = document.getElementById('c-topic');
+  document.querySelectorAll('a[data-topic]').forEach(function (a) {
+    a.addEventListener('click', function () { if (topic) topic.value = a.dataset.topic; });
+  });
+
   var year = document.querySelector('[data-year]');
   if (year) year.textContent = new Date().getFullYear();
 })();
